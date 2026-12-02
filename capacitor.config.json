@@ -1,0 +1,14 @@
+{
+  "appId": "com.verdant.plantid",
+  "appName": "Verdant",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_leaf",
+      "iconColor": "#B8F04A"
+    }
+  }
+}

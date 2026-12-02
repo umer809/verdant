@@ -1,0 +1,13 @@
+name = "verdant-id"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+
+# Per-IP throttle: 12 identifications per minute. Generous for a person,
+# tight enough that one script cannot spend the 500/day quota instantly.
+[[ratelimits]]
+name = "IDENT_LIMITER"
+namespace_id = "1001"
+
+[ratelimits.simple]
+limit = 12
+period = 60

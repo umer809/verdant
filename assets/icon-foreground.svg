@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g transform="translate(512 512) scale(0.72) translate(-512 -512)">
+    
+  <g transform="translate(512 512)">
+    <path d="M-128 196 C-268 54 -244 -150 -58 -262 C-8 -174 2 -72 -22 22 C-42 104 -80 162 -128 196 Z" fill="#0a1d12" opacity="0.93"/>
+    <path d="M34 214 C118 120 146 4 124 -112 C40 -62 -18 24 -34 122 C-44 176 -12 204 34 214 Z" fill="#0a1d12" opacity="0.6"/>
+    <path d="M-128 196 C-96 92 -72 -26 -58 -262" fill="none" stroke="#b8f04a" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+  </g>
+  </g>
+</svg>

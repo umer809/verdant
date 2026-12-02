@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/app/src/main/assets/public/
+dist/
+build/
+*.apk
+*.aab
+*.ipa
+
+# Local machine config
+android/local.properties
+android/.idea/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing secrets — never commit these. Back them up offline.
+.secrets/
+*.jks
+*.keystore
+keystore.properties
+
+# Generated screenshots / temp files
+.opencode/
+*.log

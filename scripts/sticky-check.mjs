@@ -1,0 +1,10 @@
+﻿import puppeteer from "puppeteer-core";
+const b=await puppeteer.launch({executablePath:"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",headless:"new"});
+const p=await b.newPage(); await p.setViewport({width:390,height:700});
+const now=Date.now(); const iso=d=>new Date(now-d*86400000).toISOString();
+const s={version:2,onboarded:true,pro:false,profile:{name:"A",experience:"",interests:[]},settings:{apiKey:"",theme:"dark",units:"metric",notifications:false,reminderHour:9},garden:[],scans:[],streak:{count:0,last:null},createdAt:iso(1)};
+await p.evaluateOnNewDocument(st=>localStorage.setItem("verdant.state.v2",JSON.stringify(st)),s);
+await p.goto("http://127.0.0.1:4173/#/identify",{waitUntil:"networkidle0"});
+await new Promise(r=>setTimeout(r,2000));
+console.log(await p.evaluate(()=>{const e=document.getElementById("id-go");const cs=getComputedStyle(e);const r=e.getBoundingClientRect();return {pos:cs.position,bottom:cs.bottom,z:cs.zIndex,top:Math.round(r.top),vh:innerHeight,navTop:Math.round(document.querySelector(".nav").getBoundingClientRect().top),media:matchMedia("(max-height: 840px)").matches,rule:[...document.styleSheets].flatMap(ss=>{try{return [...ss.cssRules]}catch{return[]}}).filter(r=>r.cssText&&r.cssText.includes(".id-cta")).map(r=>r.cssText.slice(0,120))}}));
+await b.close();

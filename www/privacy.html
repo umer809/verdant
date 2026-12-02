@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#08120E" />
+  <meta name="description" content="Verdant privacy policy: what stays on your device, what is sent when you identify a plant, and how to delete it." />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/legal.css" />
+  <title>Privacy policy — Verdant</title>
+</head>
+<body class="legal-page">
+  <main class="legal">
+    <a class="legal__brand" href="index.html">
+      <span class="legal__mark" aria-hidden="true"></span>
+      <span>Verdant<span class="legal__dot">.</span></span>
+    </a>
+
+    <p class="eyebrow">Legal</p>
+    <h1>Privacy policy</h1>
+    <p class="legal__meta">Effective 29 November 2026 &middot; Version 1.1.0 &middot; Applies to the Verdant Android app and web app</p>
+
+    <div class="legal__callout">
+      <strong>The short version</strong>
+      <p>Verdant has no analytics of its own. The free version shows ads from Google AdMob; Pro removes them. Your garden lives on your device. Photos leave your device only when you ask Verdant to identify a plant, and only to our botanical identification service.</p>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>Verdant is an independent plant care app. In this policy, “Verdant”, “we”, “us” and “our” refer to the developer of the Verdant app. You can contact us through the developer contact details published on the Verdant Google Play listing.</p>
+
+    <h2>2. What Verdant stores on your device</h2>
+    <p>Verdant stores the following in your device's local storage. It is not uploaded to a Verdant server, because there is no Verdant cloud account or sync service.</p>
+    <ul>
+      <li><strong>Your account:</strong> the name and email address you enter on the sign-up screen, stored only on your device. Your password is never stored — Verdant keeps only a salted, one-way PBKDF2-SHA256 hash used to verify you when you sign in.</li>
+      <li><strong>Your profile:</strong> the optional display name, experience level and interests you enter during onboarding.</li>
+      <li><strong>Your garden:</strong> plant nicknames, species, watering schedules, care history, journal notes and any photos you attach.</li>
+      <li><strong>Scan history:</strong> the plant names, confidence scores and photos from recent identifications.</li>
+      <li><strong>Settings:</strong> theme, reminder time, notification preference and your free-demo usage counter.</li>
+      <li><strong>Your care streak:</strong> the dates you scanned or watered a plant.</li>
+    </ul>
+    <p>You can export this data as a JSON file from <strong>Settings → Export my data</strong>, and delete all of it with <strong>Settings → Reset Verdant</strong>. Deleting the app also removes app storage, subject to your device's backup settings.</p>
+
+    <h2>3. Photos and plant identification</h2>
+    <p>Verdant does not run its own image-recognition model. Two modes exist:</p>
+    <ul>
+      <li><strong>Demo mode:</strong> the app selects an illustrative result on your device. No photo is transmitted anywhere. Demo results are always labelled as demo results.</li>
+      <li><strong>Identification mode:</strong> when you tap Identify, the selected photo and the plant organ you chose are sent over HTTPS to our third-party botanical identification service. It returns candidate species and confidence scores. The request is routed through our own server, which holds the service credentials; the app does not contain them.</li>
+    </ul>
+    <p>The identification service handles submitted images under its own terms and privacy policy. Verdant does not control its retention of API requests. If you do not want a photo transmitted, stay in demo mode and do not tap Identify in identification mode. You can request the name of the current provider through the developer contact details on our Google Play listing.</p>
+    <p>Photos you attach to a plant in your garden are stored only on your device. Verdant does not upload your garden photos.</p>
+
+    <h2>4. Notifications</h2>
+    <p>If you enable watering reminders, Verdant schedules local notifications on your device using Android's notification system. Reminder content is generated on-device from your plant names and watering schedules. No push-notification service receives your plant data.</p>
+    <p>You can turn reminders off in Verdant's settings or in Android's app notification settings at any time.</p>
+
+    <h2>5. Purchases</h2>
+    <p>The published app may offer optional Verdant Pro subscriptions or a lifetime purchase. Purchases are processed by Google Play Billing. Google receives payment and transaction information under Google's privacy policy. Verdant would receive only the purchase state needed to unlock Pro features &mdash; not your card details.</p>
+    <p>This preview build does not connect to Google Play Billing and cannot charge you. The “Pro preview” flag is stored locally and can be removed by resetting the app.</p>
+
+    <h2>6. Advertising</h2>
+    <p>The free version displays banner ads and occasional full-screen (interstitial) ads served by Google AdMob. Interstitials are only shown after you view a scan result, at most twice per session and no more than once every two minutes. Pro users do not see ads.</p>
+    <p>AdMob may use device identifiers, IP address and interaction data to select ads under Google's own privacy policy. Verdant does not receive your ad profile and does not combine ad data with your garden data. Where required, Google's consent form is shown before ads are requested; ads are otherwise requested as non-personalised. You can change your ad preferences at any time in Android <strong>Settings → Google → Ads</strong>, and you can remove ads by unlocking Pro.</p>
+    <p><strong>Note for this build:</strong> the shipped AAB currently uses Google's public test ad units, so no real advertising is served and no ad revenue is generated. Replace them with your own AdMob IDs before launch.</p>
+
+    <h2>7. What Verdant does not do</h2>
+    <ul>
+      <li>No cloud account, no sync server and no marketing email.</li>
+      <li>No analytics SDK and no cross-app tracking by Verdant itself.</li>
+      <li>No third-party analytics or crash-reporting SDKs that profile you.</li>
+      <li>No sale or rental of personal data.</li>
+      <li>No access to your contacts, precise location, microphone or health data.</li>
+    </ul>
+
+    <h2>8. Permissions</h2>
+    <ul>
+      <li><strong>Camera / photos:</strong> used only when you choose a photo to identify, diagnose or attach to a plant. The Android photo picker lets you select a single image without granting broad library access where your device supports it.</li>
+      <li><strong>Notifications:</strong> used only for the watering reminders you enable.</li>
+      <li><strong>Internet:</strong> used to reach the identification service when you request a real identification.</li>
+    </ul>
+
+    <h2>9. Children</h2>
+    <p>Verdant is not directed to children under 13. The app does not knowingly collect personal information from children. Plant care guidance is general information and is not a substitute for adult supervision around toxic plants.</p>
+
+    <h2>10. Security</h2>
+    <p>Identification requests are made over HTTPS. Your garden, account details and settings are stored in app-local storage, which is sandboxed by Android. Passwords are never stored; only a salted one-way hash is kept on-device. No method of storage or transmission is completely secure; avoid using a shared or rooted device for sensitive information.</p>
+
+    <h2>11. Your choices and rights</h2>
+    <ul>
+      <li><strong>Ads:</strong> unlock Pro to remove them, or manage ad personalisation in Android's Google Ads settings.</li>
+      <li><strong>Access and portability:</strong> export a complete JSON backup from Settings.</li>
+      <li><strong>Deletion:</strong> use Reset Verdant in Settings, or uninstall the app.</li>
+      <li><strong>Network privacy:</strong> stay in demo mode to keep all photos on-device.</li>
+      <li><strong>Notifications:</strong> disable them in-app or in Android settings.</li>
+    </ul>
+    <p>Depending on where you live, you may have additional rights under laws such as the GDPR or CCPA. Because Verdant keeps account data on your device and does not operate a personal-data server, most requests can be fulfilled directly on your device using the controls above. For anything else, contact us through the Google Play listing.</p>
+
+    <h2>12. International transfers</h2>
+    <p>If you use identification mode, your photo is transmitted to our identification service, which may process it outside your country. Its safeguards are described in its own privacy policy.</p>
+
+    <h2>13. Changes to this policy</h2>
+    <p>We may update this policy when the app changes. The effective date at the top will change, and material updates will be noted in the app's release notes. Continuing to use Verdant after an update means you accept the revised policy.</p>
+
+    <h2>14. Contact</h2>
+    <p>For privacy questions, use the developer contact email shown on the Verdant Google Play listing. Please include “Privacy” in the subject line. We aim to respond within 30 days.</p>
+
+    <div class="legal__foot">
+      <a href="index.html">← Back to Verdant</a>
+      <span>Know every leaf.</span>
+    </div>
+  </main>
+</body>
+</html>

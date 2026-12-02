@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "testing": false,
+  "appId": "ca-app-pub-XXXXXXXXXXXXXXXX~XXXXXXXXXXXX",
+  "bannerId": "ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXXXX",
+  "interstitialId": "ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXXXX",
+  "npa": true,
+  "minGapMs": 120000,
+  "maxPerSession": 2
+}
