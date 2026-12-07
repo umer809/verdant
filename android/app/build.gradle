@@ -7,13 +7,13 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace "com.verdant.plantid"
+    namespace "com.Verdant.james16"
     compileSdk rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.verdant.plantid"
+        applicationId "com.Verdant.james16"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 3
+        versionCode 4
         versionName "1.1.1"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
